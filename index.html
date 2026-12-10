@@ -45,9 +45,9 @@ nav.scrolled{box-shadow:0 2px 20px rgba(44,24,16,.08)}
 .hamburger span{width:24px;height:1.5px;background:var(--espresso);transition:all .3s}
 
 /* HERO */
-.hero{min-height:100vh;display:flex;align-items:center;position:relative;background:var(--cream) url('images/hero-suite.jpg') center center/cover no-repeat;overflow:hidden}
-.hero::before{content:'';position:absolute;inset:0;background:linear-gradient(to right,var(--cream) 0%,var(--cream) 25%,rgba(250,246,241,.88) 50%,rgba(250,246,241,.55) 75%,rgba(250,246,241,.3) 100%);pointer-events:none;z-index:1}
-.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(to bottom,rgba(250,246,241,.5) 0%,transparent 20%,transparent 80%,rgba(250,246,241,.5) 100%);pointer-events:none;z-index:1}
+.hero{min-height:100vh;display:flex;align-items:center;position:relative;background:var(--cream) url('images/hero-wooden.jpg') center center/cover no-repeat;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:linear-gradient(to right,rgba(250,246,241,.85) 0%,rgba(250,246,241,.7) 30%,rgba(250,246,241,.4) 55%,rgba(250,246,241,.15) 80%,rgba(250,246,241,.05) 100%);pointer-events:none;z-index:1}
+.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(to bottom,rgba(250,246,241,.3) 0%,transparent 15%,transparent 85%,rgba(250,246,241,.3) 100%);pointer-events:none;z-index:1}
 .hero-content{padding:8rem 0 4rem;position:relative;z-index:2}
 .hero-tag{font-size:.75rem;letter-spacing:.3em;text-transform:uppercase;color:var(--bronze);margin-bottom:1.5rem;font-weight:500}
 .hero h1{font-size:clamp(2.5rem,6vw,5rem);color:var(--espresso);margin-bottom:1.5rem;max-width:800px}
@@ -200,7 +200,7 @@ footer{background:var(--charcoal);color:var(--sand);padding:4rem 0 2rem}
   .nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:var(--cream);flex-direction:column;padding:2rem;gap:1.5rem;border-bottom:1px solid var(--sand);box-shadow:0 8px 24px rgba(44,24,16,.08)}
   .nav-links.open{display:flex}
   .hero{background-position:center center}
-  .hero::before{background:linear-gradient(to bottom,var(--cream) 0%,rgba(250,246,241,.92) 40%,rgba(250,246,241,.78) 100%)}
+  .hero::before{background:linear-gradient(to bottom,rgba(250,246,241,.7) 0%,rgba(250,246,241,.5) 40%,rgba(250,246,241,.3) 100%)}
   .hero h1{font-size:clamp(2rem,8vw,3rem)}
   .hero-stats{flex-direction:row;flex-wrap:wrap;gap:1.5rem}
   .hero-stats .stat{flex:1 1 40%}
